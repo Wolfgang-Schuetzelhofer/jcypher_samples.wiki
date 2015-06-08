@@ -4,4 +4,13 @@ The **JCypher Samples** project was introduced together with release 2.0.0 of JC
 <br/>Two more sample classes are `ShakespeareGraph` and `MovieDatabase`. They provide some basic insight into using JCypher-Query-DSL. They are found in package `iot.jcypher.samples.basic`.
 ### Getting Started
 You can either clone the repository from the master(trunk) or from a release tag. Or you can download a .zip file containing the sources from the master(trunk) or from the [releases page](https://github.com/Wolfgang-Schuetzelhofer/jcypher_samples/releases). The samples project is being build with maven and contains the dependency to JCypher in its pom.xml file.
-<br/>**Note:** JCypher is released to **maven central**, so you don't have to manually download JCypher.
+
+**Note:** JCypher is released to **maven central**, so you don't have to manually download JCypher.
+<br/>Just add the dependency:
+```xml
+<dependency>
+  <groupId>net.iot-solutions.graphdb</groupId>
+   <artifactId>jcypher</artifactId>
+   <version>2.5.0</version>
+</dependency>
+```
