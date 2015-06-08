@@ -1,5 +1,5 @@
 # Welcome to the JCypher Samples wiki
-The **JCypher Samples** project was introduced together with release 2.0.0 of JCypher.
+The **JCypher Samples** project was introduced together with release 2.0.0 of [**JCypher**](http://wolfgang-schuetzelhofer.github.io/jcypher/).
 <br/>The core sample is the 'PEOPLE-DOMAIN' sample. You can find it in package `iot.jcypher.samples.domain.people`. It was introduced to demonstrate how complex business domains are mapped to graph databases (Neo4J) by using **JCypher**. The sample is intended to grow step by step as new features are implemented in JCypher. The class to start with is `PeopleDomain`. Find a class diagramm of the [PEOPLE-DOMAIN here](https://raw.githubusercontent.com/Wolfgang-Schuetzelhofer/jcypher_samples/master/src/main/resources/people-domain-classes.png). Class `iot.jcypher.samples.domain.people.Population` is used to populate the sample model. You have to edit `iot.jcypher.samples.domain.people.graph_access.Config` to configure your database access.
 <br/>Two more sample classes are `ShakespeareGraph` and `MovieDatabase`. They provide some basic insight into using JCypher-Query-DSL. They are found in package `iot.jcypher.samples.basic`.
 ### Getting Started
