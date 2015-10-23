@@ -14,6 +14,6 @@ You can either clone the repository from the master(trunk) or from a release tag
 <dependency>
   <groupId>net.iot-solutions.graphdb</groupId>
    <artifactId>jcypher</artifactId>
-   <version>2.7.1</version>
+   <version>3.0.0</version>
 </dependency>
 ```
